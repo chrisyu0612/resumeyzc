@@ -1,3 +1,0 @@
-# Cloudflare Pages 静态站点配置
-name = "resumeyzc"
-pages_build_output_dir = "."
