@@ -35,12 +35,13 @@ if errorlevel 1 (
 
 echo.
 echo [3/4] 创建 GitHub 仓库 resumeyzc 并推送...
+for /f "delims=" %%i in ('"%GH%" api user -q .login') do set GHUSER=%%i
 "%GH%" repo create resumeyzc --public --source=. --remote=origin --push
 if errorlevel 1 (
     echo.
     echo 若仓库已存在，尝试直接推送...
     git remote remove origin 2>nul
-    git remote add origin https://github.com/%USERNAME%/resumeyzc.git
+    git remote add origin https://github.com/%GHUSER%/resumeyzc.git
     git branch -M main
     git push -u origin main
 )
