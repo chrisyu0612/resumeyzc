@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#243044"/>
+  <circle cx="100" cy="75" r="40" fill="url(#grad)" opacity="0.8"/>
+  <ellipse cx="100" cy="165" rx="55" ry="35" fill="url(#grad)" opacity="0.6"/>
+</svg>
