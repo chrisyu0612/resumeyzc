@@ -16,3 +16,10 @@ desktop.ini
 
 # 本地打包（如有）
 *.zip
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
